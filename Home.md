@@ -14,4 +14,6 @@ MRE files are usually put in /MRE directory on the phone storage/memory card.
 
 MRE APIs have "vm_" prefix.
 
+MRE apps are loaded and executed from RAM (not XIP ROM).
+
 Note that other Chinese phone chipset vendors had similar "platforms", among them: MRP, WRE (Spreadtrum).
