@@ -10,6 +10,8 @@ MRE uses .vxp extension for applications. The actual file format varies. For exa
 
 Also, there may be ".vsm" for dynamically loadable library.
 
+MRE files are usually put in /MRE directory on the phone storage/memory card.
+
 MRE APIs have "vm_" prefix.
 
 Note that other Chinese phone chipset vendors had similar "platforms", among them: MRP, WRE (Spreadtrum).
