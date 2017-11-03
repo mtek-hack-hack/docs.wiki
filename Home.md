@@ -6,7 +6,7 @@
 
 At some point, Mediatek allowed to implement "standalone" applications for their MIUI/Nucleus OS. This stuff was called "MRE" (apparently, "Mediatek Runtime Environment"). It was hosted (SDKs and stuff) on http://mre.mediatek.com , but since then, was gone.
 
-MRE uses ELF format for application, with .vxp file extension. Seeed RePhone user applications are based exactly on MRE executable format.
+MRE uses .vxp extension for applications. The actual file format varies. For example, for RePhone, it's pure ELF pure. But there're other .vxp's seen which have different, proprietary format (e.g. initial signature 0x78 0xda).
 
 MRE APIs have "vm_" prefix.
 
