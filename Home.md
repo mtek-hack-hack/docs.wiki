@@ -10,4 +10,4 @@ MRE uses ELF format for application, with .vxp file extension. Seeed RePhone use
 
 MRE APIs have "vm_" prefix.
 
- 
+Note that other Chinese phone chipset vendors had similar "platforms", among them: MRP, WRE (Spreadtrum).
