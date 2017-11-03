@@ -45,7 +45,7 @@ VIVA is compressed image, consisting (mostly) of code. The most obvious way to e
 
 ### ALICE
 
-One of the components of VIVA image is ALICE, which appears to be kind of kernel (of course, you would expect ROM image to contain kernel, and then ALICE is kind of kernel #2 of some other stuff). Oftentime, VIVA contains only ALICE, and then VIVA = GFH for ALICE + ALICE. Compressed ALICE has signature of "ALICE_1". Uncompressed ALICE (ALICE.bin) has signature of "CAKE". Compression appears to be handled by ALICE.exe tool.
+One of the components of VIVA image is ALICE, which appears to be kind of kernel (of course, you would expect ROM image to contain kernel, and then ALICE is kind of kernel #2 of some other stuff). Oftentime, VIVA contains only ALICE, and then VIVA = GFH for ALICE + ALICE. Compressed ALICE has signature of "ALICE_1" (there's also "ALICE_2"). Uncompressed ALICE (ALICE.bin) has signature of "CAKE". Compression appears to be handled by ALICE.exe tool.
 
 ## CATD
 
