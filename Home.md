@@ -8,6 +8,8 @@ At some point, Mediatek allowed to implement "standalone" applications for their
 
 MRE uses .vxp extension for applications. The actual file format varies. For example, for RePhone, it's pure ELF pure. But there're other .vxp's seen which have different, proprietary format (e.g. initial signature 0x78 0xda).
 
+Also, there may be ".vsm" for dynamically loadable library.
+
 MRE APIs have "vm_" prefix.
 
 Note that other Chinese phone chipset vendors had similar "platforms", among them: MRP, WRE (Spreadtrum).
