@@ -8,7 +8,7 @@ At some point, Mediatek allowed to implement "standalone" applications for their
 
 MRE uses .vxp extension for applications. The actual file format varies. For example, for RePhone, it's pure ELF pure. But there're other .vxp's seen which have different, proprietary format (e.g. initial signature 0x78 0xda).
 
-Also, there may be ".vsm" for dynamically loadable library.
+Also, there may be ".vsm" for dynamically loadable library ("shared modules").
 
 MRE files are usually put in /MRE directory on the phone storage/memory card.
 
