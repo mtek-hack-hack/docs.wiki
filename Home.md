@@ -8,4 +8,6 @@ At some point, Mediatek allowed to implement "standalone" applications for their
 
 MRE uses ELF format for application, with .vxp file extension. Seeed RePhone user applications are based exactly on MRE executable format.
 
+MRE APIs have "vm_" prefix.
+
  
